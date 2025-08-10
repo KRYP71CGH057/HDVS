@@ -2,11 +2,6 @@
 
 This Streamlit application provides interactive visualizations and analyses of healthcare data. It includes modules for demographic, timeline, and treatment analysis, enabling users to explore patterns and gain insights from healthcare datasets.
 
----
-## **Live Demo**
-
-The application is live! Check it out here:  
-[Healthcare Data Insights App](https://healthcare-data-insights-project-nmt6hvguokpvmhdx9knm49.streamlit.app)
 
 ---
 ## **Features**
@@ -106,7 +101,7 @@ Contributions are welcome! To contribute:
 
 ## **License**
 
-This project is licensed under the [MIT License](LICENSE).
+
 
 
 

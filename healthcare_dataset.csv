@@ -55499,3 +55499,152 @@ KYle pEREz,61,Female,AB-,Obesity,2020-01-23,Taylor Sullivan,Tucker-Moyer,Cigna,3
 HEATher WaNG,38,Female,B+,Hypertension,2020-07-13,Joe Jacobs DVM,"and Mahoney Johnson Vasquez,",UnitedHealthcare,27620.764717427424,347,Urgent,2020-08-10,Ibuprofen,Abnormal
 JENniFER JOneS,43,Male,O-,Arthritis,2019-05-25,Kimberly Curry,"Jackson Todd and Castro,",Medicare,32451.092358488677,321,Elective,2019-05-31,Ibuprofen,Abnormal
 jAMES GARCiA,53,Female,O+,Arthritis,2024-04-02,Dennis Warren,Henry Sons and,Aetna,4010.134171643987,448,Urgent,2024-04-29,Ibuprofen,Abnormal
+ChIEdOzI aDeKOlA,34,Male,O+,Malaria,2024-03-15,Dr. Amina Musa,Lagoon Hospital Lagos,NHIS,892.50,215,Emergency,2024-03-18,Artemether-Lumefantrine,Abnormal
+FUNMi ADEBAyO,61,Female,A-,Typhoid,2025-01-22,Dr. Tunde Okafor,University College Hospital Ibadan,Hygeia HMO,1543.75,312,Urgent,2025-01-29,Ciprofloxacin,Normal
+OlUWASEgUN oKAFOR,29,Male,B+,Lassa Fever,2024-11-07,Dr. Ngozi Eze,Federal Medical Centre Abeokuta,AXA Mansard,5876.40,104,Emergency,2024-11-15,Ribavirin,Inconclusive
+HAdiZA UsMAN,45,Female,AB-,Schistosomiasis,2025-02-14,Dr. Ibrahim Sani,Aminu Kano Teaching Hospital,NHIS,3200.00,411,Elective,2025-02-21,Praziquantel,Normal
+KOfI MENSAh,52,Male,O-,Sickle Cell Disease,2024-09-03,Dr. Ama Boateng,Korle Bu Teaching Hospital Accra,National Health Insurance,7421.80,222,Urgent,2024-09-10,Hydroxyurea,Abnormal
+PrIyAnSh PATEL,38,Male,A+,Dengue,2025-04-18,Dr. Rajiv Sharma,Apollo Hospitals Mumbai,Star Health,5210.30,305,Emergency,2025-04-25,Acetaminophen,Abnormal
+SoFiA RoDrIgUeS,71,Female,B-,Chagas Disease,2024-08-12,Dr. Carlos Mendez,Hospital das Clínicas São Paulo,SulAmérica Saúde,6890.55,188,Elective,2024-08-20,Benznidazole,Normal
+LI WEI,63,Male,AB+,Hepatitis B,2025-03-09,Dr. Zhang Wei,Peking Union Medical College Hospital,Ping An Insurance,10250.90,456,Urgent,2025-03-17,Entecavir,Abnormal
+SaRAh CONnOR,29,Female,O-,Lyme Disease,2024-10-05,Dr. James Wilson,Mayo Clinic Rochester,UnitedHealthcare,8450.25,144,Elective,2024-10-12,Doxycycline,Normal
+TaRIk aL-FaRISi,44,Male,B+,Leishmaniasis,2025-05-30,Dr. Fatima Zahra,King Faisal Hospital Riyadh,Tawuniya,9230.60,277,Emergency,2025-06-06,Amphotericin B,Inconclusive
+nGoZI cHIAmA,56,Female,A-,Breast Cancer,2024-07-19,Dr. Adebayo Oni,National Hospital Abuja,NHIS,20450.75,321,Elective,2024-07-29,Paclitaxel,Abnormal
+KeViN OTIeNo,40,Male,O+,Epilepsy,2025-01-08,Dr. Wambui Kariuki,Kenyatta National Hospital NHIF,NHIF,3780.40,115,Urgent,2025-01-15,Valproate,Normal
+mArIa FeRnAnDeZ,68,Female,AB-,Glaucoma,2024-12-01,Dr. Juan Carlos,Hospital Angeles Mexico,Seguro Popular,5670.25,204,Elective,2024-12-08,Latanoprost,Abnormal
+aLiYa rAhIM,33,Female,B+,Postpartum Hemorrhage,2025-02-28,Dr. Leila Abadi,Shariati Hospital Tehran,Iran Insurance,8340.90,301,Emergency,2025-03-05,Oxytocin,Normal
+JeAn DuBoIS,59,Male,A-,Psoriasis,2024-11-11,Dr. Élise Laurent,Hôpital Pitié-Salpêtrière Paris,Assurance Maladie,7120.35,412,Elective,2024-11-18,Methotrexate,Inconclusive
+JiMOh aBDul,22,Male,O+,Road Traffic Accident,2025-04-05,Dr. Bola Adekunle,LUTH Idi-Araba Lagos,Reliance HMO,15670.80,101,Emergency,2025-04-12,Tranexamic Acid,Abnormal
+XiAo LiNg,47,Female,B-,Rheumatic Fever,2024-10-21,Dr. Wang Jian,Huashan Hospital Shanghai,China Life,6340.50,218,Urgent,2024-10-29,Penicillin,Normal
+DaViD mUKANkA,50,Male,A+,Buruli Ulcer,2025-03-17,Dr. Joseph Katumba,Mulago Hospital Kampala,Prudential Uganda,4270.25,325,Elective,2025-03-25,Rifampicin,Abnormal
+SoPhIE clERk,36,Female,O-,Endometriosis,2024-09-14,Dr. Emma Johnson,St Thomas' Hospital London,BUPA,9870.60,108,Elective,2024-09-22,Leuprolide,Inconclusive
+RaJesH KuMAR,41,Male,B+,Snake Bite,2025-05-12,Dr. Priya Singh,AIIMS Delhi,Star Health,12580.75,209,Emergency,2025-05-18,Polyvalent Antivenom,Normal
+Name,Age,Sex,Blood Type,Medical Condition,Admission Date,Doctor,Hospital,Insurance Provider,Billing Amount,Room Number,Admission Type,Discharge Date,Medication,Test Result
+oLuWaSeYI aDeGbItE,31,Male,B+,Meningitis,2025-06-09,Dr. Nneka Obi,Lagos State University Teaching Hospital,Reliance HMO,11240.60,189,Emergency,2025-06-15,Ceftriaxone,Abnormal
+sArAh jOhNsOn,44,Female,A-,Lupus,2025-07-14,Dr. Emily Chen,Mayo Clinic Phoenix,Blue Cross,28750.30,276,Elective,2025-08-03,Belimumab,Normal
+cHibUzOr nWaNkWO,29,Female,O+,Chronic Kidney Disease,2025-09-22,Dr. Adeola Williams,National Hospital Abuja,NHIS,32460.80,156,Urgent,2025-10-10,Erythropoietin,Inconclusive
+rAjIv sInGh,63,Male,B-,Osteoporosis,2025-11-11,Dr. Priya Patel,Fortis Hospital Mumbai,Star Health,13420.45,321,Elective,2025-11-25,Zoledronate,Abnormal
+fAtOU dIoP,37,Female,A+,Gout,2025-12-03,Dr. Amadou Diallo,Hôpital Fann Dakar,Sunu Assurances,8760.90,210,Urgent,2025-12-12,Allopurinol,Normal
+mArIo rOsSi,52,Male,O-,Peptic Ulcer,2025-01-17,Dr. Sofia Conti,Policlinico Umberto I Roma,Sanità Italiana,15840.70,143,Elective,2025-02-01,Omeprazole,Abnormal
+aIsHa mAhMoUd,25,Female,B+,Fibromyalgia,2025-03-29,Dr. Hassan El-Sayed,Cairo University Hospitals,Allianz Egypt,14230.80,198,Urgent,2025-04-07,Duloxetine,Inconclusive
+dAmIAn kOwALsKi,48,Male,A+,Bell's Palsy,2025-05-14,Dr. Ewa Nowak,Medical University of Warsaw,Lux Med,9650.25,176,Emergency,2025-05-20,Prednisone,Normal
+gRaCe oWuOr,61,Female,AB-,Diverticulitis,2025-08-21,Dr. Joseph Kamau,Aga Khan Hospital Nairobi,Jubilee Insurance,20450.60,154,Urgent,2025-09-03,Metronidazole,Abnormal
+jAvIEr rOdRiGuEz,39,Male,O+,Sleep Apnea,2025-10-19,Dr. Carlos Mendez,Hospital Clínic Barcelona,Adeslas,18730.40,245,Elective,2025-11-02,CPAP Therapy,Normal
+nGoZI cHiDi,33,Female,B+,Cerebral Aneurysm,2025-04-08,Dr. Tunde Okafor,University College Hospital Ibadan,Hygeia HMO,42870.90,87,Emergency,2025-04-15,Nimodipine,Inconclusive
+eLiJaH sEmBuYA,19,Male,A-,Sickle Cell Crisis,2025-07-30,Dr. Fatima Yusuf,Aminu Kano Teaching Hospital,NHIS,18450.75,102,Urgent,2025-08-05,Hydroxyurea,Abnormal
+aLiCe nGuYeN,56,Female,O-,Pancreatitis,2025-09-17,Dr. Ken Tanaka,Bệnh viện Chợ Rẫy Ho Chi Minh,Bảo Việt Insurance,27650.20,189,Elective,2025-10-01,Octreotide,Normal
+oLuWaToBi aDeLeKe,42,Male,B+,Guillain-Barré Syndrome,2025-11-23,Dr. Obioma Nwankwo,Lagos University Teaching Hospital,Reliance HMO,35120.30,76,Emergency,2025-12-01,IV Immunoglobulin,Abnormal
+sOpHiA pApAdOpOuLoU,29,Female,A+,Myasthenia Gravis,2025-12-14,Dr. Dimitrios Athanasiou,Evangelismos Hospital Athens,Interamerican,29840.80,210,Urgent,2025-12-28,Pyridostigmine,Inconclusive
+cHeNg wEi,47,Male,AB+,Liver Cirrhosis,2025-02-28,Dr. Zhang Wei,Peking Union Medical College Hospital,Ping An,38760.40,321,Elective,2025-03-15,Lactulose,Normal
+aMiNa jAbEr,34,Female,O-,Polycystic Ovarian Syndrome,2025-05-05,Dr. Leila Abadi,Shariati Hospital Tehran,Iran Insurance,12450.90,154,Urgent,2025-05-19,Spironolactone,Abnormal
+dAvId mUtIsYa,58,Male,B+,Heart Failure,2025-08-12,Dr. Akinyi Omondi,Moi Teaching Hospital,NHIF,41230.70,245,Emergency,2025-08-25,Furosemide,Inconclusive
+mArIa lOuReIrO,41,Female,A-,Cystic Fibrosis,2025-10-08,Dr. Antonio Silva,Hospital Santa Maria Lisbon,ADSE,35420.60,198,Elective,2025-10-22,Ivacaftor,Normal
+kAbIr sInGh,22,Male,O+,Organ Transplant Rejection,2025-11-30,Dr. Priya Sharma,Medanta Hospital Gurgaon,Star Health,57240.50,87,Urgent,2025-12-07,Tacrolimus,Abnormal
+mUsA aBuBaKaR,19,Male,O+,Lassa Fever,2025-03-18,Dr. Ibrahim Sani,Aminu Kano Teaching Hospital,Reliance HMO,18420.75,218,Emergency,2025-03-25,Ribavirin,Abnormal
+aMiNaH jAlaL,34,Female,B-,Maternal Sepsis,2025-06-22,Dr. Fatima Yusuf,National Hospital Abuja,NHIS,28750.60,301,Urgent,2025-06-30,Piperacillin-Tazobactam,Normal
+cHiKeDi eZe,42,Male,A+,Traumatic Brain Injury,2025-09-15,Dr. Obioma Nwankwo,Lagos University Teaching Hospital,Hygeia HMO,42180.90,102,Emergency,2025-09-22,Mannitol,Inconclusive
+fUnMi aDeLeYe,57,Female,O-,Breast Cancer,2025-01-14,Dr. Segun Adebayo,University College Hospital Ibadan,AXA Mansard,51230.25,189,Elective,2025-02-03,Tamoxifen,Abnormal
+yUsuF sAnI,23,Male,B+,Snake Bite,2025-07-11,Dr. Bola Adekunle,Federal Medical Centre Katsina,NHIS,15640.80,209,Emergency,2025-07-18,Polyvalent Antivenom,Normal
+nGoZI oKaFoR,29,Female,A-,Cholera,2025-08-03,Dr. Amina Musa,Lagos State University Teaching Hospital,Reliance HMO,8740.50,215,Urgent,2025-08-09,Doxycycline,Abnormal
+hUsSaInI dAnJaMa,65,Male,AB+,Prostate Cancer,2025-04-29,Dr. Tunde Okafor,National Hospital Abuja,Hygeia HMO,38450.70,321,Elective,2025-05-20,Bicalutamide,Inconclusive
+aIsHaTu mOhAmMeD,31,Female,O+,Ectopic Pregnancy,2025-11-17,Dr. Halima Sule,Aminu Kano Teaching Hospital,NHIS,32460.35,154,Emergency,2025-11-25,Methotrexate,Normal
+oLuWaSeUn oYeDeJi,48,Male,B-,Burn Injuries,2025-10-08,Dr. Chukwudi Okeke,Garki Hospital Abuja,Reliance HMO,42170.80,87,Urgent,2025-10-15,Silver Sulfadiazine,Abnormal
+zAiNaB bElLo,26,Female,A+,Malaria Coma,2025-12-14,Dr. Ngozi Eze,Lagos University Teaching Hospital,AXA Mansard,18430.60,67,Emergency,2025-12-21,Artemether,Inconclusive
+cHuKwU eMeKa,53,Male,O-,Hypertensive Crisis,2025-05-06,Dr. Adeola Williams,Federal Medical Centre Owerri,NHIS,14250.90,245,Urgent,2025-05-13,Labetalol,Normal
+fArIdA sAnI,44,Female,B+,Rheumatic Heart Disease,2025-02-27,Dr. Ibrahim Sani,Aminu Kano Teaching Hospital,Reliance HMO,28760.40,332,Elective,2025-03-18,Penicillin,Abnormal
+rAjEsH kUmAr,38,Male,B+,Dengue Shock,2025-07-25,Dr. Priya Singh,AIIMS Delhi,Star Health,24560.75,95,Emergency,2025-08-01,Platelet Transfusion,Abnormal
+mA LiWeI,61,Female,O-,Stroke,2025-09-12,Dr. Zhang Wei,Peking Union Hospital,China Life,42180.30,456,Urgent,2025-09-28,Alteplase,Inconclusive
+sOpHiA mArTiNeZ,33,Female,A-,Zika Virus,2025-04-17,Dr. Carlos Mendez,Hospital das Clínicas São Paulo,SulAmérica,15620.80,198,Elective,2025-05-03,Acetaminophen,Normal
+aLi hAsSaN,29,Male,AB+,Crush Injury,2025-10-30,Dr. Khalid Hassan,King Faisal Hospital Riyadh,Tawuniya,32450.60,101,Emergency,2025-11-06,Tetanus Toxoid,Abnormal
+jAmEs oTiEnO,50,Male,B-,Burkitt Lymphoma,2025-08-19,Dr. Akinyi Omondi,Moi Teaching Hospital,NHIF,51240.25,189,Elective,2025-09-10,R-CHOP Chemotherapy,Inconclusive
+eMiLy nGoYI,45,Female,O+,Tetanus,2025-01-23,Dr. Joseph Katumba,Mulago Hospital Kampala,Prudential,18450.90,210,Urgent,2025-01-31,Human TIG,Normal
+mArCo rOsSi,39,Male,A-,Appendicitis,2025-03-07,Dr. Sofia Conti,Policlinico Umberto I Roma,Sanità Italiana,28760.75,143,Emergency,2025-03-14,Ceftriaxone,Abnormal
+tArIk nOuR,52,Male,B+,Leishmaniasis,2025-06-14,Dr. Fatima Zahra,King Faisal Hospital Riyadh,Tawuniya,15620.30,277,Elective,2025-07-02,Sodium Stibogluconate,Normal
+sArAh cHeNg,27,Female,AB-,Melioidosis,2025-11-08,Dr. Wei Zhang,Tan Tock Seng Hospital Singapore,Great Eastern,32450.40,154,Urgent,2025-11-22,Ceftazidime,Inconclusive
+aLeXaNdEr pEtRoV,63,Male,O+,Anthrax,2025-12-03,Dr. Ivan Volkov,Botkin Hospital Moscow,SOGAZ,28750.80,217,Emergency,2025-12-11,Ciprofloxacin,Abnormal
+fAtUmAtA tOuRe,34,Female,B-,Schistosomiasis,2025-04-05,Dr. Amadou Diallo,Hôpital Fann Dakar,Sunu Assurances,12430.60,411,Elective,2025-04-20,Praziquantel,Normal
+jOhN mAThERu,41,Male,A+,Rabies Exposure,2025-07-18,Dr. Wambui Kariuki,Kenyatta National Hospital,NHIF,8760.90,115,Urgent,2025-07-25,HRIG Vaccine,Abnormal
+eRiC kIpKoEcH,58,Male,AB-,Rift Valley Fever,2025-09-29,Dr. Akinyi Omondi,Moi Teaching Hospital,NHIF,18450.70,208,Elective,2025-10-15,Ribavirin,Inconclusive
+mArIa lOpEz,22,Female,O+,Toxic Shock Syndrome,2025-02-14,Dr. Juan Carlos,Hospital Angeles Mexico,Seguro Popular,28760.25,301,Emergency,2025-02-21,Clindamycin,Normal
+cHeNg yUaN,47,Male,B+,H7N9 Influenza,2025-05-28,Dr. Wang Jian,Shanghai Public Health Center,China Life,42180.90,456,Urgent,2025-06-10,Oseltamivir,Abnormal
+kAbIr sInGh,36,Male,O-,Nipah Virus,2025-08-24,Dr. Rajiv Sharma,Christian Medical College Vellore,Star Health,51240.60,189,Emergency,2025-09-03,Ribavirin,Inconclusive
+aMiRa aL-fAdL,29,Female,A+,MERS-CoV,2025-10-12,Dr. Khalid Hassan,King Faisal Specialist Hospital,Tawuniya,42170.30,245,Urgent,2025-10-25,Interferon Beta,Normal
+sAtOsHi tAnAkA,53,Male,B-,Radiation Sickness,2025-11-30,Dr. Ken Tanaka,National Institute of Radiological Sciences,Japan Health,57240.80,332,Elective,2025-12-15,Prussian Blue,Abnormal
+cHiBuIkEm eZe,28,Male,O+,Cerebral Malaria,2025-04-17,Dr. Nneka Obi,Lagos State University Teaching Hospital,Reliance HMO,18420.60,102,Emergency,2025-04-24,Artesunate,Abnormal
+aIsHa bAlOgUn,36,Female,B-,Ovarian Cancer,2025-07-03,Dr. Segun Adebayo,National Hospital Abuja,NHIS,52170.80,289,Elective,2025-07-29,Carboplatin,Inconclusive
+mUsTAPhA gArBa,19,Male,A+,Road Traffic Accident,2025-09-14,Dr. Ibrahim Sani,Aminu Kano Teaching Hospital,Reliance HMO,28750.40,115,Urgent,2025-09-21,Blood Transfusion,Normal
+fUNkE aDeKOlA,62,Female,O-,Glaucoma,2025-11-08,Dr. Adeola Williams,University College Hospital Ibadan,Hygeia HMO,12450.90,204,Elective,2025-11-22,Timolol,Abnormal
+yEmI aLiYu,41,Female,B+,Leprosy,2025-02-19,Dr. Fatima Yusuf,Federal Medical Centre Gusau,NHIS,8760.75,325,Urgent,2025-03-05,Dapsone,Normal
+cHiJinDiE uChE,33,Male,AB-,Testicular Torsion,2025-05-30,Dr. Obioma Nwankwo,Lagos University Teaching Hospital,AXA Mansard,18420.30,154,Emergency,2025-06-04,Orchiectomy,Abnormal
+nGoZI cHIkA,24,Female,A-,Postpartum Depression,2025-08-12,Dr. Amina Musa,National Hospital Abuja,Reliance HMO,14230.80,123,Elective,2025-08-29,Sertraline,Inconclusive
+oLanReWaJu oGuNlE,55,Male,O+,Esophageal Cancer,2025-10-25,Dr. Tunde Okafor,University College Hospital Ibadan,Hygeia HMO,42180.60,189,Urgent,2025-11-12,Pembrolizumab,Normal
+aDaMu sAnI,47,Male,B-,Industrial Chemical Burn,2025-12-17,Dr. Bola Adekunle,Garki Hospital Abuja,NHIS,32450.75,87,Emergency,2025-12-24,Debridement,Abnormal
+hAjArA mAiGaNi,29,Female,O+,Obstructed Labor,2025-01-11,Dr. Halima Sule,Aminu Kano Teaching Hospital,Reliance HMO,28750.90,301,Urgent,2025-01-18,Emergency C-section,Inconclusive
+mArIa FeRnAnDeS,44,Female,B+,Yellow Fever,2025-03-22,Dr. Carlos Silva,Instituto Oswaldo Cruz Rio,SulAmérica,15620.40,198,Elective,2025-04-05,Supportive Care,Normal
+rAjIv MeHrA,61,Male,O-,Kyasanur Forest Disease,2025-06-15,Dr. Priya Sharma,Manipal Hospital Bangalore,Star Health,28760.75,217,Emergency,2025-06-23,Ribavirin,Abnormal
+aLiCe cHeN,38,Female,A-,Gestational Diabetes,2025-09-07,Dr. Wei Zhang,Peking Union Medical College Hospital,Ping An,12450.30,245,Urgent,2025-09-14,Insulin,Inconclusive
+kHaLiD aL-FaRiSi,52,Male,B+,Marburg Virus,2025-11-30,Dr. Fatima Zahra,King Faisal Specialist Hospital,Tawuniya,57240.80,76,Emergency,2025-12-12,Supportive Care,Normal
+sAmUeL oWuOr,43,Male,AB-,Acute Pancreatitis,2025-02-14,Dr. Joseph Kamau,Aga Khan Hospital Nairobi,Jubilee Insurance,32460.25,154,Urgent,2025-02-28,Octreotide,Abnormal
+eLiZaBeTh mÜlLeR,29,Female,O+,Tularemia,2025-04-09,Dr. Hans Schmidt,Charité Berlin,AOK,28750.60,210,Elective,2025-04-23,Gentamicin,Inconclusive
+jAmEs oBiEnG,37,Male,A-,Noma Cancrum Oris,2025-07-26,Dr. Kwame Asante,Komfo Anokye Teaching Hospital,National Health Insurance,15620.90,101,Emergency,2025-08-02,Metronidazole,Normal
+sOpHiA pAvLoU,64,Female,B-,West Nile Virus,2025-10-19,Dr. Dimitrios Athanasiou,Evangelismos Hospital Athens,Interamerican,18450.75,332,Urgent,2025-10-29,Supportive Care,Abnormal
+aLeXaNdEr iVaNoV,58,Male,O+,Crimean-Congo HF,2025-12-22,Dr. Ivan Volkov,Botkin Hospital Moscow,SOGAZ,42180.40,189,Emergency,2025-12-31,Ribavirin,Inconclusive
+fAtUmAtA bA,33,Female,AB+,Buruli Ulcer,2025-01-30,Dr. Amadou Diallo,Hôpital Fann Dakar,Sunu Assurances,12430.50,325,Elective,2025-02-14,Rifampicin,Normal
+hIrOshI tAnAkA,45,Male,B-,Norovirus,2025-03-18,Dr. Ken Tanaka,Tokyo Metropolitan Hospital,Japan Health,8760.80,143,Urgent,2025-03-25,Oral Rehydration,Abnormal
+eMiLy nDiAo,51,Female,O-,Acute Glomerulonephritis,2025-05-12,Dr. Akinyi Omondi,Moi Teaching Hospital,NHIF,28760.30,276,Elective,2025-05-27,Prednisone,Inconclusive
+cArLoS rOdRiGuEz,39,Male,A+,Hantavirus,2025-08-07,Dr. Sofia Morales,Hospital Clínic Barcelona,Adeslas,32450.90,115,Emergency,2025-08-14,Ribavirin,Normal
+aMiRa jAbEr,42,Female,B-,Toxoplasmosis,2025-11-11,Dr. Leila Abadi,Shariati Hospital Tehran,Iran Insurance,15620.75,204,Urgent,2025-11-25,Sulfadiazine,Abnormal
+dAvId kAmAu,63,Male,O+,Aortic Dissection,2025-02-28,Dr. Wambui Kariuki,Kenyatta National Hospital,NHIF,57240.60,87,Emergency,2025-03-09,Propranolol,Inconclusive
+lE vAn tHi,48,Female,AB-,Melanoma,2025-04-25,Dr. Nguyen Minh,Bệnh viện Chợ Rẫy Ho Chi Minh,Bảo Việt,42170.80,289,Elective,2025-05-12,Nivolumab,Normal
+jAvIeR lOpEz,31,Male,B+,Q Fever,2025-06-30,Dr. Juan Carlos,Hospital Angeles Mexico,Seguro Popular,18450.40,217,Urgent,2025-07-07,Doxycycline,Abnormal
+sArAh mAThErs,57,Female,A-,Mesothelioma,2025-09-24,Dr. James Wilson,Mayo Clinic Rochester,UnitedHealthcare,51230.75,332,Elective,2025-10-15,Pemetrexed,Inconclusive
+kAbIr kHaN,26,Male,O+,Scrub Typhus,2025-12-15,Dr. Rajesh Kumar,Apollo Hospitals Delhi,Star Health,28750.30,154,Emergency,2025-12-22,Azithromycin,Normal
+mArIa gArCiA,35,Female,B-,Chikungunya,2025-01-07,Dr. Antonio Silva,Hospital Santa Maria Lisbon,ADSE,12450.60,245,Urgent,2025-01-14,Naproxen,Abnormal
+yUsUf rAhMaN,59,Male,AB+,Dracunculiasis,2025-03-11,Dr. Hasan Rahman,Dhaka Medical College Hospital,Green Delta,8760.90,301,Elective,2025-03-25,Metronidazole,Inconclusive
+sTePhEn oDiHiAmBo,44,Male,O-,Kaposi Sarcoma,2025-05-04,Dr. Joseph Katumba,Mulago Hospital Kampala,Prudential,32460.80,189,Urgent,2025-05-19,Paclitaxel,Normal
+aLeX cHmIeLeWsKi,37,Female,A+,Trench Fever,2025-07-28,Dr. Ewa Nowak,Medical University of Warsaw,Lux Med,15620.50,176,Emergency,2025-08-04,Doxycycline,Abnormal
+fAtiMa aL-zAhRa,29,Female,B-,Rift Valley Fever,2025-10-21,Dr. Khalid Hassan,King Faisal Hospital Jeddah,Tawuniya,28760.90,208,Elective,2025-11-03,Ribavirin,Inconclusive
+mArKo pEtRoViĆ,53,Male,O+,Brucellosis,2025-12-28,Dr. Ivan Janković,Clinical Center Serbia,Dinamicko,18450.80,321,Urgent,2026-01-04,Doxycycline+Rifampin,Normal
+eRiC kIpChOgE,46,Male,AB-,Amoebic Dysentery,2025-02-03,Dr. Akinyi Omondi,Moi Teaching Hospital,NHIF,12430.70,210,Elective,2025-02-10,Metronidazole,Abnormal
+sOpHiE dUpOnT,39,Female,O+,Legionnaires' Disease,2025-04-16,Dr. Élise Laurent,Hôpital Bichat Paris,Assurance Maladie,32450.60,143,Emergency,2025-04-23,Levofloxacin,Inconclusive
+aNiL kUmAr,62,Male,B-,Japanese Encephalitis,2025-06-19,Dr. Rajiv Sharma,Christian Medical College Vellore,Star Health,42180.50,456,Urgent,2025-07-02,Supportive Care,Normal
+mArIa rOsA,34,Female,A+,Chagas Disease,2025-08-26,Dr. Carlos Mendez,Hospital das Clínicas São Paulo,SulAmérica,28750.70,188,Elective,2025-09-09,Benznidazole,Abnormal
+jOhN aNdErSoN,58,Male,O-,Pneumonic Plague,2025-11-23,Dr. James Wilson,CDC Atlanta,UnitedHealthcare,57240.90,102,Emergency,2025-12-01,Gentamicin,Inconclusive
+hUsSEiN mAiGaNi,19,Male,O+,Cerebral Palsy Complications,2025-06-08,Dr. Ibrahim Sani,Aminu Kano Teaching Hospital,Reliance HMO,28750.40,156,Elective,2025-06-22,Baclofen,Abnormal
+aIsHaTu yUsUf,34,Female,B-,Uterine Fibroids,2025-09-11,Dr. Fatima Yusuf,National Hospital Abuja,NHIS,42180.75,189,Urgent,2025-09-29,Myomectomy,Inconclusive
+oLanIYoLa aDeSiNa,42,Male,A+,Industrial Amputation,2025-11-03,Dr. Obioma Nwankwo,Lagos University Teaching Hospital,AXA Mansard,57240.60,87,Emergency,2025-11-12,Reconstructive Surgery,Normal
+mArIa oKaFoR,57,Female,O-,Trypanosomiasis,2025-02-26,Dr. Adeola Williams,University College Hospital Ibadan,Hygeia HMO,18450.90,217,Elective,2025-03-12,Pentamidine,Abnormal
+yUsuF hAmZa,41,Male,B+,Poliomyelitis Sequelae,2025-05-19,Dr. Chukwudi Okeke,National Orthopaedic Hospital Enugu,NHIS,12450.30,325,Urgent,2025-06-03,Physical Therapy,Inconclusive
+nGoZI oBi,33,Female,AB-,Ovarian Torsion,2025-08-14,Dr. Amina Musa,Garki Hospital Abuja,Reliance HMO,28760.40,154,Emergency,2025-08-21,Oophorectomy,Normal
+cHiKwUeMeKa uBaNi,24,Male,B-,Envenomation (Scorpion),2025-10-07,Dr. Bola Adekunle,Federal Medical Centre Abeokuta,NHIS,15620.80,209,Urgent,2025-10-14,Antivenom,Abnormal
+fArIdA aLiYu,55,Female,O+,Retinoblastoma,2025-01-15,Dr. Segun Adebayo,National Hospital Abuja,Hygeia HMO,51230.25,289,Elective,2025-02-05,Enucleation,Inconclusive
+aDaMu sHeHu,47,Male,A-,Traumatic Pneumothorax,2025-04-08,Dr. Ibrahim Sani,Aminu Kano Teaching Hospital,Reliance HMO,32450.70,115,Emergency,2025-04-15,Chest Tube,Normal
+zAiNaB dAnJaMa,29,Female,B+,Peripartum Cardiomyopathy,2025-07-01,Dr. Halima Sule,Lagos University Teaching Hospital,AXA Mansard,42180.90,245,Urgent,2025-07-19,Bromocriptine,Abnormal
+rAjIv sHaRmA,38,Male,B+,Kala-Azar,2025-06-25,Dr. Priya Singh,Rajendra Institute Patna,Star Health,28750.60,277,Elective,2025-07-10,Amphotericin B,Inconclusive
+mA LiJiE,61,Female,O-,SARS-CoV-3,2025-09-12,Dr. Zhang Wei,Shanghai Public Health Center,China Life,57240.80,456,Emergency,2025-09-28,Molnupiravir,Normal
+sOpHiA gOmEz,33,Female,A-,Chagas Cardiomyopathy,2025-04-17,Dr. Carlos Mendez,Instituto de Cardiología Buenos Aires,OSDE,42180.40,198,Urgent,2025-05-03,Benznidazole,Abnormal
+aLi aBDuLrAhMaN,29,Male,AB+,Landmine Injury,2025-10-30,Dr. Khalid Hassan,King Fahd Hospital Jeddah,Tawuniya,51230.60,101,Emergency,2025-11-06,Debridement,Inconclusive
+jAmEs kIpRoTiCh,50,Male,B-,Aflatoxicosis,2025-08-19,Dr. Akinyi Omondi,Moi Teaching Hospital,NHIF,28760.75,189,Elective,2025-09-10,N-Acetylcysteine,Normal
+eMiLy mLaMbO,45,Female,O+,Podoconiosis,2025-01-23,Dr. Joseph Katumba,Mulago Hospital Kampala,Prudential,18450.30,210,Urgent,2025-01-31,Lymphedema Management,Abnormal
+mArCo fErRaRi,39,Male,A-,Asbestosis,2025-03-07,Dr. Sofia Conti,Policlinico Milano,Sanità Italiana,42180.75,143,Emergency,2025-03-14,Oxygen Therapy,Inconclusive
+tArIk aL-sAyEd,52,Male,B+,Cutaneous Leishmaniasis,2025-06-14,Dr. Fatima Zahra,King Khaled Hospital Riyadh,Tawuniya,15620.90,277,Elective,2025-07-02,Cryotherapy,Normal
+sArAh wOnG,27,Female,AB-,Necrotizing Fasciitis,2025-11-08,Dr. Wei Zhang,Tan Tock Seng Singapore,Great Eastern,51240.40,154,Urgent,2025-11-22,Surgical Debridement,Abnormal
+aLeXaNdEr sMiRnOv,63,Male,O+,Chernobyl-Related Thyroid CA,2025-12-03,Dr. Ivan Volkov,Russian Research Centre Moscow,SOGAZ,57240.25,189,Emergency,2025-12-11,Thyroidectomy,Inconclusive
+fAtUmAtA dIaLLo,34,Female,B-,Onchocerciasis,2025-04-05,Dr. Amadou Diallo,Hôpital Fann Dakar,Sunu Assurances,12430.80,411,Elective,2025-04-20,Ivermectin,Normal
+jOhN kAmAu,41,Male,A+,Acute Flaccid Myelitis,2025-07-18,Dr. Wambui Kariuki,Kenyatta National Hospital,NHIF,28750.90,115,Urgent,2025-07-25,IV Immunoglobulin,Abnormal
+eRiC cHeBoN,58,Male,AB-,Brucellosis,2025-09-29,Dr. Akinyi Omondi,Moi Teaching Hospital,NHIF,15620.40,321,Elective,2025-10-15,Doxycycline+Rifampin,Inconclusive
+mArIa rAmIrEz,22,Female,O+,Diphtheria,2025-02-14,Dr. Juan Carlos,Hospital Infantil Mexico,Seguro Popular,28760.60,301,Emergency,2025-02-21,DAT Antitoxin,Normal
+cHeNg mInG,47,Male,B+,Hepatitis E,2025-05-28,Dr. Wang Jian,Peking Union Hospital,China Life,18450.90,456,Urgent,2025-06-10,Supportive Care,Abnormal
+kAbIr hUsSaIn,36,Male,O-,Silicosis,2025-08-24,Dr. Rajesh Kumar,Apollo Hospitals Delhi,Star Health,42180.50,189,Emergency,2025-09-03,Bronchodilators,Inconclusive
+aMiRa aL-mUtAiRi,29,Female,A+,Rift Valley Fever,2025-10-12,Dr. Khalid Hassan,King Faisal Hospital Riyadh,Tawuniya,28750.30,208,Urgent,2025-10-25,Ribavirin,Normal
+sAtOsHi yAmAmOtO,53,Male,B-,Fukushima Radiation Sickness,2025-11-30,Dr. Ken Tanaka,National Inst. Radiol. Sci.,Japan Health,57240.80,332,Elective,2025-12-15,Potassium Iodide,Abnormal
+lE tHaNh,48,Female,AB-,Dengue Hemorrhagic Fever,2025-04-25,Dr. Nguyen Minh,BV Chợ Rẫy HCMC,Bảo Việt,42170.40,289,Urgent,2025-05-12,Platelet Transfusion,Inconclusive
+jAvIeR rUiZ,31,Male,B+,Ciguatera Poisoning,2025-06-30,Dr. Juan Carlos,Hospital Angeles Mexico,Seguro Popular,12450.60,217,Emergency,2025-07-07,Mannitol,Normal
+sArAh vAn dEr mErWe,57,Female,A-,Mesothelioma,2025-09-24,Dr. James Wilson,Chris Hani Baragwanath SA,Discovery Health,51230.75,332,Elective,2025-10-15,Cisplatin,Abnormal
+kAbIr aHmEd,26,Male,O+,Snake Bite (Cobra),2025-12-15,Dr. Rajesh Kumar,CMC Vellore,Star Health,28750.90,154,Emergency,2025-12-22,Polyvalent Antivenom,Inconclusive
+mArIa sIlVa,35,Female,B-,Yaws,2025-01-07,Dr. Antonio Silva,Hospital Santa Maria Lisbon,ADSE,15620.50,245,Urgent,2025-01-14,Azithromycin,Normal
+yUsUf iSrAeL,59,Male,AB+,Echinococcosis,2025-03-11,Dr. Hasan Rahman,Ichilov Hospital Tel Aviv,Maccabi,42180.80,301,Elective,2025-03-25,Albendazole,Abnormal
+sTePhEn kIpKeNo,44,Male,O-,Burkitt Lymphoma,2025-05-04,Dr. Joseph Katumba,Mulago Hospital Kampala,Prudential,51240.60,189,Urgent,2025-05-19,R-CHOP Chemo,Inconclusive
+aLeXaNdRa pEtRoVa,37,Female,A+,Tick-Borne Encephalitis,2025-07-28,Dr. Ivan Volkov,Botkin Hospital Moscow,SOGAZ,28760.50,176,Emergency,2025-08-04,Supportive Care,Normal
+fAtiMa aL-hAsHeMi,29,Female,B-,MERS-CoV,2025-10-21,Dr. Khalid Hassan,King Faisal Specialist RUH,Tawuniya,57240.90,245,Elective,2025-11-03,Interferon Beta,Abnormal
+mArKo sToJaNoViĆ,53,Male,O+,Tularemia,2025-12-28,Dr. Ivan Janković,Clinical Center Serbia,Dinamicko,18450.70,321,Urgent,2026-01-04,Gentamicin,Inconclusive
